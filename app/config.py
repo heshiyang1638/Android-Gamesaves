@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 import os
 import shutil
+import sys
 from pathlib import Path
 
 APP_NAME = "Android 存档管家"
@@ -16,7 +17,11 @@ APP_SUBTITLE = "手机单机游戏存档备份与跨机同步"
 APP_VERSION = "0.1.0"
 
 # app/config.py -> app/ -> 项目根目录
-BASE_DIR = Path(__file__).resolve().parent.parent
+# 打包成 exe 后，以 exe 所在目录为准，这样 adb 与 data 都跟着绿色包走
+if getattr(sys, "frozen", False):
+    BASE_DIR = Path(sys.executable).resolve().parent
+else:
+    BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
 BACKUP_ROOT = DATA_DIR / "backups"
 TMP_DIR = DATA_DIR / "tmp"

@@ -45,6 +45,16 @@ powershell -ExecutionPolicy Bypass -File setup_adb.ps1
 python selftest.py
 ```
 
+### 打包成 exe
+
+```powershell
+powershell -ExecutionPolicy Bypass -File build_exe.ps1
+```
+
+输出 `dist\release\Android-Gamesaves-vX.Y.Z-win64.zip`（约 52 MB），内含 exe、内置 adb 和说明，解压双击即用，不需要装 Python。
+
+> 注意：conda 版 Python 打包时需额外补 `Library\bin\sqlite3.dll`，否则 exe 启动会因 `ImportError: _sqlite3` 直接退出。`build_exe.ps1` 已自动处理。
+
 ---
 
 ## 使用流程
