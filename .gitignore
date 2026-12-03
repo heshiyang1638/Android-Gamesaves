@@ -1,0 +1,22 @@
+# 运行期数据：配置、SQLite 索引、备份包、临时快照、日志
+/data/
+
+# 内置 adb（17 MB，用 setup_adb.ps1 下载）
+/tools/adb/
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
