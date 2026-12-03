@@ -9,7 +9,16 @@ BASE_DIR = Path(__file__).resolve().parent
 if str(BASE_DIR) not in sys.path:
     sys.path.insert(0, str(BASE_DIR))
 
-from PySide6.QtWidgets import QApplication  # noqa: E402
+try:
+    from PySide6.QtWidgets import QApplication  # noqa: E402
+except ImportError:  # pragma: no cover
+    sys.stderr.write(
+        "缺少依赖 PySide6。\n"
+        f"当前解释器：{sys.executable}\n"
+        "请先安装依赖：\n"
+        "    pip install -r requirements.txt\n"
+    )
+    raise SystemExit(1)
 
 from app.config import APP_NAME  # noqa: E402
 from app.ui.main_window import MainWindow  # noqa: E402

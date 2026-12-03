@@ -1,7 +1,7 @@
 """离线自检：不连手机，验证模块导入、界面构建和核心算法是否正常。
 
 用法：
-    D:\\Programs\\miniconda3\\envs\\py312\\python.exe selftest.py
+    python selftest.py
 """
 
 from __future__ import annotations
