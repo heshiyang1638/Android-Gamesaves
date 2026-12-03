@@ -4,6 +4,16 @@ Windows 桌面工具：数据线连接手机 → 自动列出应用 → 差分�
 
 纯 adb 实现，不刷机、不改系统分区、不影响保修。
 
+| 设备 | 游戏 |
+|---|---|
+| ![设备](docs/screenshots/device.png) | ![游戏](docs/screenshots/games.png) |
+
+| 存档识别 | 备份库 |
+|---|---|
+| ![存档识别](docs/screenshots/save.png) | ![备份库](docs/screenshots/backup.png) |
+
+> 截图由 `preview.py` 生成，序列号与本地路径会自动打码，游戏列表只展示疑似游戏。
+
 ---
 
 ## 运行

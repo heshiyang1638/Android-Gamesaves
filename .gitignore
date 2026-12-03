@@ -4,9 +4,6 @@
 # 本机解释器路径（run.bat 读取）
 /python_path.txt
 
-# 真机截图会带出设备序列号、本地路径与应用清单，不入库
-/docs/screenshots/
-
 # 内置 adb（17 MB，用 setup_adb.ps1 下载）
 /tools/adb/
 *.zip
